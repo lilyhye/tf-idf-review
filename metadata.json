@@ -1,0 +1,5 @@
+{
+  "name": "TF-IDF Business Insight Dashboard",
+  "description": "A comprehensive dashboard analyzing product keyword data using TF-IDF scores to derive business insights.",
+  "requestFramePermissions": []
+}
